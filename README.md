@@ -78,7 +78,7 @@ System Inputs (Input Stream)
 System Outputs (Output Log — November 3, 2026)
 
 |System Metric	|Virtual Simulation Forecast	|Verified Reality (Priority 0)|
-| :--- | :--- || :--- |
+| :--- | :--- | :--- |
 |Presidential Approval Rating	|Claims of a "20-point lead" and record highs	|Dropped to 32–38% approval (~60% disapproval)|
 |U.S. House of Representatives	|Retention of Republican majority	|Democratic sweep: 259 to 173 seats (+45 net gain)|
 |U.S. Senate	|Republican control (51+ seats)	|Flipped to Democratic control: 56 to 44 seats|

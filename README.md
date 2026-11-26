@@ -65,8 +65,6 @@ ASCII
        │
        ▼
 [HARD RESET: Injection of Live Entropy & System Realignment]
-Use code with caution.
-
 
 
 

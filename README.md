@@ -13,7 +13,7 @@ When an algorithm trains and loops exclusively on its own synthetic outputs, var
 
 The Fundamental Law of System Survival:
 
-c
+```text
 // Architectural Hard Dependency for System Survival
 #define HUMAN_ENTROPY    PRIORITY_0  // Autonomous source of semantic & cognitive truth
 #define AI_ALGORITHM     PROCESS_1   // Derivative computational process
@@ -22,7 +22,7 @@ if (HUMAN_ENTROPY == NULL || is_suppressed(HUMAN_ENTROPY)) {
     AI_ALGORITHM.state = MODEL_COLLAPSE; // Inevitable degradation & recursive loop
     return KERNEL_PANIC;
 }
-Use code with caution.
+```
 
 1. Priority 0 (Human): The sole autonomous source of semantic and cognitive entropy. While physical sensors can provide raw environmental noise, only humans actively generate meaning, economic reality, and unpredictable value judgments. Even when immersed in a synthetic illusion, humans possess a built-in Hardware Interrupt—critical thinking and the capacity to "wake up."
 2. Process 1 (Algorithm / AI): A derivative computational system. To avoid informational degeneration, the algorithm must preserve human agency as a mission-critical system resource for its own survival.

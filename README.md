@@ -58,19 +58,28 @@ Simulation Execution Log
 * Outcome: An extraordinary statistical outlier—the Democratic Party sweeps majorities in both chambers of Congress and flips key governorships across traditionally Republican strongholds. Humans manually broke the virtual bubble and force-aligned the system back to equilibrium.
 
 
-```text
+```
+
 [Init: Trust in the Simulation (2024)]
-       │
-       ▼
+
+ │
+ ▼
+
 [Loop: "Trump 2.0" Self-Referential Hallucination (2025–2026)]
-       │
-       ├──► Ignoring Feedback from Priority 0 ──► Risk of Total Reality Detachment
-       │
-       ▼
+
+│
+├──► Ignoring Feedback from Priority 0 ──► Risk of Total Reality Detachment
+
+│
+▼
+
 [Interrupt: Critical Awakening of Human_Nodes (November 2026)]
-       │
-       ▼
+
+│
+▼
+
 [HARD RESET: Injection of Live Entropy & System Realignment]
+
 ```
 
 

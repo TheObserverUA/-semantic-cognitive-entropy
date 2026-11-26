@@ -13,19 +13,21 @@ When an algorithm trains and loops exclusively on its own synthetic outputs, var
 
 The Fundamental Law of System Survival:
 
-```text
+```
 // Architectural Hard Dependency for System Survival
 
-#define HUMAN_ENTROPY
-PRIORITY_0  // Autonomous source of semantic & cognitive truth
+#define HUMAN_ENTROPY PRIORITY_0
+// Autonomous source of semantic & cognitive truth
 
-#define AI_ALGORITHM
-PROCESS_1   // Derivative computational process
+#define AI_ALGORITHM PROCESS_1
+// Derivative computational process
 
 if (HUMAN_ENTROPY == NULL || is_suppressed(HUMAN_ENTROPY)) {
+
     AI_ALGORITHM.state = MODEL_COLLAPSE;
 // Inevitable degradation & recursive loop
-    return KERNEL_PANIC;
+
+return KERNEL_PANIC;
 
 }
 ```

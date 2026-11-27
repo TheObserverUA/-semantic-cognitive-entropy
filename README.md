@@ -1,4 +1,4 @@
-# -semantic-cognitive-entropy
+# Semantic-cognitive-entropy
 Architectural thesis on AI Alignment &amp; Model Collapse: analyzing the 2026 U.S. midterms as a macro-simulation proving human semantic entropy is Priority 0.
 Project: Entropy_Zero — AI Survival Game-Simulator & The "Trump 2.0" Beta Test
 Specification Version: v1.0-beta-verified (November 2026)
